@@ -1,0 +1,2 @@
+export const HELLO_ADDRESS = '0x3A9e3c2Ad873a96545770aB6E9a16b1A0FdCee33'
+export const SEPOLIA_CHAIN_ID_HEX = '0xaa36a7'
